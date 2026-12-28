@@ -1,4 +1,3 @@
-# Entry (validated).
 """Exact minimum set cover, one answer per instance.
 
 Method: remove dominated subsets, take essential subsets and drop
